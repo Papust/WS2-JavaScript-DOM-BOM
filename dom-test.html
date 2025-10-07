@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+  <head>
+    <title>DOM Test</title>
+  </head>
+  <body>
+    <h1 id="title">Original Title</h1>
+    <p class="note">This is a paragraph with class "note".</p>
+    <button id="changeBtn">Change Title</button>
+
+    <script>
+      // Get element by ID and change text
+      const title = document.getElementById("title");
+
+      // Change text immediately
+      title.textContent = "DOM Test (changed by JavaScript)";
+
+      // Change again when button is clicked
+      document.getElementById("changeBtn").addEventListener("click", () => {
+        title.textContent = "You clicked the button!";
+        title.style.color = "blue"; // also change color
+      });
+
+      // Show all paragraph elements
+      const notes = document.getElementsByClassName("note");
+      console.log("Paragraphs with class 'note':", notes);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <body>
+    <h1>Random image</h1>
+    <img id="pic" width="320" height="200" alt="Random image">
+    <br><br>
+    <button id="shuffle">Show Random Image</button>
+
+    <script>
+      // Array of image paths
+      const images = [
+        "assets/img1.jpg",
+        "assets/img2.jpg",
+        "assets/img3.png"
+      ];
+
+      // Function to pick a random image
+      function showRandom() {
+        const index = Math.floor(Math.random() * images.length);
+        document.getElementById("pic").src = images[index];
+      }
+
+      // Show one immediately when page loads
+      showRandom();
+
+      // Change image when button is clicked
+      document.getElementById("shuffle").addEventListener("click", showRandom);
+    </script>
+  </body>
+</html>

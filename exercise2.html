@@ -1,0 +1,12 @@
+<!doctype html>
+<html><body>
+  <div id="output"></div>
+  <script>
+    function repeatingText(text, times){
+      let html="";
+      for(let i=0;i<times;i++){ html += `${i+1}. ${text}<br>`; }
+      document.getElementById("output").innerHTML = html;
+    }
+    repeatingText("Practice makes progress", 30);
+  </script>
+</body></html>

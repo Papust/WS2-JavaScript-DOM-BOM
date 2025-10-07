@@ -1,0 +1,13 @@
+<!doctype html>
+<html><body>
+  <h1>Are you a student?</h1>
+  <button id="ask">Click to answer</button>
+  <p id="result"></p>
+
+  <script>
+    document.getElementById("ask").addEventListener("click", () => {
+      const answer = confirm("Are you a student?");
+      document.getElementById("result").textContent = String(answer);
+    });
+  </script>
+</body></html>

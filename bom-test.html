@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+  <body>
+    <h1>BOM Playground</h1>
+    <p id="ua"></p>
+
+    <button onclick="history.back()">Back</button>
+    <button onclick="history.forward()">Forward</button>
+    <button onclick="location.href='https://www.google.com'">Go Google</button>
+
+    <script>
+      // Navigator object
+      document.getElementById("ua").textContent = navigator.userAgent;
+
+      // Window sizes
+      console.log("innerWidth:", window.innerWidth);
+      console.log("screen width:", window.screen.width);
+
+      // Location object
+      console.log("href:", location.href);
+    </script>
+  </body>
+</html>
